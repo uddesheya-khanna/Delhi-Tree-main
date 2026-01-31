@@ -1,0 +1,69 @@
+{
+  "spots": [
+    {
+      "id": "miy-1",
+      "name": "Lodhi Colony Vacant Lot",
+      "coordinates": [77.2250, 28.5780],
+      "suitability": 0.92,
+      "vacantLand": 0.95,
+      "heatIntensity": 0.9,
+      "pollutionLevel": 0.88,
+      "populationDensity": 0.85,
+      "areaSqm": 1200,
+      "potentialTrees": 240,
+      "description": "Abandoned plot near Lodhi Gardens. High shade potential."
+    },
+    {
+      "id": "miy-2",
+      "name": "Khan Market Rooftop Zone",
+      "coordinates": [77.2240, 28.6000],
+      "suitability": 0.78,
+      "vacantLand": 0.6,
+      "heatIntensity": 0.9,
+      "pollutionLevel": 0.85,
+      "populationDensity": 0.95,
+      "areaSqm": 800,
+      "potentialTrees": 160,
+      "description": "Rooftop greening opportunity. Urban heat island hotspot."
+    },
+    {
+      "id": "miy-3",
+      "name": "Connaught Place Median",
+      "coordinates": [77.2160, 28.6310],
+      "suitability": 0.85,
+      "vacantLand": 0.7,
+      "heatIntensity": 0.95,
+      "pollutionLevel": 0.9,
+      "populationDensity": 0.98,
+      "areaSqm": 600,
+      "potentialTrees": 120,
+      "description": "Central Delhi landmark. Dense footfall, high visibility."
+    },
+    {
+      "id": "miy-4",
+      "name": "Nehru Park Extension",
+      "coordinates": [77.2300, 28.6080],
+      "suitability": 0.88,
+      "vacantLand": 0.85,
+      "heatIntensity": 0.82,
+      "pollutionLevel": 0.75,
+      "populationDensity": 0.8,
+      "areaSqm": 2000,
+      "potentialTrees": 400,
+      "description": "Extension of existing green space. Natural forest adjacency."
+    },
+    {
+      "id": "miy-5",
+      "name": "Dwarka Sector 9 Wasteland",
+      "coordinates": [77.0580, 28.5850],
+      "suitability": 0.95,
+      "vacantLand": 0.98,
+      "heatIntensity": 0.92,
+      "pollutionLevel": 0.88,
+      "populationDensity": 0.9,
+      "areaSqm": 3500,
+      "potentialTrees": 700,
+      "description": "Large vacant tract. Ideal for pilot Miyawaki forest."
+    }
+  ]
+}

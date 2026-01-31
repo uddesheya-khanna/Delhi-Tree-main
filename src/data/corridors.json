@@ -1,0 +1,44 @@
+{
+  "corridors": [
+    {
+      "id": "cor-1",
+      "name": "Lodhi Road Green Corridor",
+      "path": [[77.2180, 28.5840], [77.2195, 28.5870], [77.2210, 28.5900], [77.2225, 28.5930], [77.2240, 28.5960]],
+      "upvotes": 142,
+      "downvotes": 12,
+      "status": "approved",
+      "heatReduction": 2.3,
+      "greenScore": 0.85
+    },
+    {
+      "id": "cor-2",
+      "name": "Janpath Walkway",
+      "path": [[77.2150, 28.6150], [77.2165, 28.6100], [77.2180, 28.6050], [77.2195, 28.6000]],
+      "upvotes": 89,
+      "downvotes": 5,
+      "status": "suggested",
+      "heatReduction": 1.8,
+      "greenScore": 0.72
+    },
+    {
+      "id": "cor-3",
+      "name": "Ring Road East Green Belt",
+      "path": [[77.2090, 28.6139], [77.2120, 28.6145], [77.2150, 28.6150]],
+      "upvotes": 234,
+      "downvotes": 23,
+      "status": "approved",
+      "heatReduction": 3.1,
+      "greenScore": 0.55
+    },
+    {
+      "id": "cor-4",
+      "name": "CP to India Gate Promenade",
+      "path": [[77.2150, 28.6310], [77.2200, 28.6280], [77.2250, 28.6240], [77.2300, 28.6180]],
+      "upvotes": 312,
+      "downvotes": 18,
+      "status": "approved",
+      "heatReduction": 2.8,
+      "greenScore": 0.78
+    }
+  ]
+}

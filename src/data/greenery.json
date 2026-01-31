@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "park",
+        "name": "Lodhi Gardens"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.2185, 28.5820],
+          [77.2235, 28.5820],
+          [77.2235, 28.5865],
+          [77.2185, 28.5865],
+          [77.2185, 28.5820]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "park",
+        "name": "India Gate Lawns"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.2295, 28.6120],
+          [77.2345, 28.6120],
+          [77.2345, 28.6170],
+          [77.2295, 28.6170],
+          [77.2295, 28.6120]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "treeCluster",
+        "density": 0.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.2200, 28.5920]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "treeCluster",
+        "density": 0.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.2160, 28.6080]
+      }
+    }
+  ]
+}

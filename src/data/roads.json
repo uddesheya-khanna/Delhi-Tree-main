@@ -1,0 +1,92 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r1",
+        "name": "Ring Road Section",
+        "greenScore": 0.3,
+        "treeDensity": 0.2,
+        "parkProximity": 0.4,
+        "medianWidth": 0.3,
+        "lowTraffic": 0.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.2090, 28.6139],
+          [77.2120, 28.6145],
+          [77.2150, 28.6150],
+          [77.2180, 28.6155],
+          [77.2210, 28.6160]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r2",
+        "name": "Lodhi Road",
+        "greenScore": 0.85,
+        "treeDensity": 0.9,
+        "parkProximity": 0.95,
+        "medianWidth": 0.8,
+        "lowTraffic": 0.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.2180, 28.5840],
+          [77.2195, 28.5870],
+          [77.2210, 28.5900],
+          [77.2225, 28.5930],
+          [77.2240, 28.5960]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r3",
+        "name": "Janpath",
+        "greenScore": 0.72,
+        "treeDensity": 0.75,
+        "parkProximity": 0.8,
+        "medianWidth": 0.7,
+        "lowTraffic": 0.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.2150, 28.6150],
+          [77.2165, 28.6100],
+          [77.2180, 28.6050],
+          [77.2195, 28.6000]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r4",
+        "name": "Connaught Place Outer",
+        "greenScore": 0.45,
+        "treeDensity": 0.5,
+        "parkProximity": 0.6,
+        "medianWidth": 0.4,
+        "lowTraffic": 0.3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.2090, 28.6310],
+          [77.2120, 28.6315],
+          [77.2150, 28.6310],
+          [77.2180, 28.6305],
+          [77.2210, 28.6300]
+        ]
+      }
+    }
+  ]
+}

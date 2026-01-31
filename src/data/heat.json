@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"intensity": 0.9}, "geometry": {"type": "Point", "coordinates": [77.2160, 28.6310]}},
+    {"type": "Feature", "properties": {"intensity": 0.85}, "geometry": {"type": "Point", "coordinates": [77.2120, 28.6150]}},
+    {"type": "Feature", "properties": {"intensity": 0.8}, "geometry": {"type": "Point", "coordinates": [77.2240, 28.6000]}},
+    {"type": "Feature", "properties": {"intensity": 0.75}, "geometry": {"type": "Point", "coordinates": [77.2350, 28.6100]}},
+    {"type": "Feature", "properties": {"intensity": 0.7}, "geometry": {"type": "Point", "coordinates": [77.2100, 28.6050]}}
+  ]
+}
